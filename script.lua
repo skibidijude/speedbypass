@@ -44,7 +44,7 @@ local function disableSpeedBypass()
 end
 
 local screenGui = Instance.new("ScreenGui")
-screenGui.Name = "SpeedBypassGUI"
+screenGui.Name = "Lights Speed Bypass"
 screenGui.Parent = player:WaitForChild("PlayerGui")
 
 local mainFrame = Instance.new("Frame")
